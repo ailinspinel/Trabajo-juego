@@ -1,0 +1,143 @@
+
+/* =================================
+   AQUA WORLD - ESTILOS GENERALES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #061D35;
+    color: white;
+}
+
+/* ENCABEZADO */
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #083B60;
+    border-bottom: 4px solid #20C4D8;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #7DEBFF;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #D2F5FF;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+/* INFORMACION */
+
+.informacion {
+    background: #10466B;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #20C4D8;
+    text-align: center;
+}
+
+.informacion h2 {
+    color: #7DEBFF;
+    margin-bottom: 10px;
+}
+
+.informacion p {
+    line-height: 1.6;
+    color: #E2F8FF;
+}
+
+/* ZONA DE ANIMACION */
+
+.juego {
+    background: #0B3454;
+    padding: 15px;
+    border-radius: 15px;
+    border: 2px solid #167E9C;
+}
+
+/* MARCADOR */
+
+.marcador {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 18px;
+    margin-bottom: 12px;
+    background: #06263F;
+    border-radius: 10px;
+    color: #7DEBFF;
+    font-weight: bold;
+}
+
+/* CANVAS */
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 500px;
+    background: #087EAE;
+    border-radius: 10px;
+    cursor: crosshair;
+}
+
+/* CONTROLES */
+
+.controles {
+    margin-top: 15px;
+    padding: 15px;
+    background: #06263F;
+    border-radius: 10px;
+    line-height: 1.8;
+    color: #D2F5FF;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    background: #083B60;
+    color: #9DDDEC;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    canvas {
+        height: 420px;
+    }
+
+    .informacion {
+        padding: 15px;
+    }
+
+    .juego {
+        padding: 8px;
+    }
+
+}
